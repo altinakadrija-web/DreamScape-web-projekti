@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamScape | Hyrje</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Navigimi kryesor">
+      <a href="index.html" class="logo">Dream<span>Scape</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="katalogu.html">Katalogu</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="login.html" class="active">Hyrje</a></li>
+        <li><a href="register.html" class="btn btn-nav">Regjistrohu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-card" aria-label="Formulari i hyrjes">
+      <h1>Hyr në Llogari</h1>
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email adresa</label>
+          <input type="email" id="loginEmail" name="email" placeholder="emer@shembull.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Fjalëkalimi</label>
+          <div class="password-wrapper">
+            <input type="password" id="loginPassword" name="password" placeholder="Shkruani fjalëkalimin" required>
+            <button type="button" class="toggle-password-btn" data-target="loginPassword" aria-pressed="false">Shfaq</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="choice-group">
+            <label class="choice-label">
+              <input type="checkbox" id="rememberSession" name="remember">
+              Më mbaj të kyçur në këtë pajisje
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn" style="width: 100%;">Kyçu</button>
+
+        <div id="loginMessage" class="form-message" role="alert"></div>
+      </form>
+
+      <p class="form-footer-link">
+        Nuk ke ende llogari? <a href="register.html">Regjistrohu këtu</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 DreamScape. Të gjitha të drejtat e rezervuara.</p>
+      <p>kontakt@dreamscape-ks.com | +383 44 123 456</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
