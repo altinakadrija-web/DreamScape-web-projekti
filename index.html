@@ -1,11 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamScape | Ballina</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+  <header>
+    <nav class="navbar" aria-label="Navigimi kryesor">
+      <a href="index.html" class="logo">Dream<span>Scape</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Ballina</a></li>
+        <li><a href="katalogu.html">Katalogu</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="register.html" class="btn btn-nav">Regjistrohu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="slider-section" aria-label="Prezantimi i luleve DreamScape">
+      <div class="slider-wrapper">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=1200&q=80" alt="Buqetë me lule të freskëta pranverore">
+          <div class="slide-overlay">
+            <h1>Buqeta Natyrale me Stil</h1>
+            <p>Krijime të punuara me dorë nga floristët e DreamScape për çdo moment të veçantë.</p>
+            <a href="katalogu.html" class="btn btn-accent">Shfleto Katalogun</a>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=1200&q=80" alt="Aranzhime lulesh për dasma dhe ceremoni">
+          <div class="slide-overlay">
+            <h2>Dekore për Dasma &amp; Evente</h2>
+            <p>Kompozime elegante dhe ngjyra të harmonizuara për ceremoni, fejesa dhe mbrëmje festive.</p>
+            <a href="rreth-nesh.html" class="btn">Mëso Për Shërbimet</a>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80" alt="Bimë të gjelbra dhe orkide për ambient të brendshëm">
+          <div class="slide-overlay">
+            <h2>Bimë Dekorative për Shtëpi &amp; Zyrë</h2>
+            <p>Bimë të shëndetshme dhe vazo estetike që sjellin qetësi dhe freski çdo ditë.</p>
+            <a href="katalogu.html" class="btn btn-accent">Porosit Tani</a>
+          </div>
+        </div>
+
+        <button type="button" class="slider-arrow prev-arrow" id="prevSlide" aria-label="Slide i mëparshëm">&#10094;</button>
+        <button type="button" class="slider-arrow next-arrow" id="nextSlide" aria-label="Slide i radhës">&#10095;</button>
+
+        <div class="slider-dots" role="tablist" aria-label="Zgjidh slide">
+          <button type="button" class="dot active" aria-label="Slide 1"></button>
+          <button type="button" class="dot" aria-label="Slide 2"></button>
+          <button type="button" class="dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading" class="section-title">Përzgjedhje e Javës</h2>
+      <div class="cards-flex">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=600&q=80" alt="Buqetë trëndafilash rozë me eukalipt">
+          <div class="card-content">
+            <span class="card-tag">Buqeta</span>
+            <h3>Buqetë "Romanca"</h3>
+            <p>Trëndafila rozë të përzgjedhur dhe gjethe eukalipti me aromë të freskët.</p>
+            <div class="card-footer">
+              <span class="price">25.00 €</span>
+              <a href="katalogu.html" class="btn btn-outline">Shiko Në Katalog</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=600&q=80" alt="Orkide e bardhë në vazo">
+          <div class="card-content">
+            <span class="card-tag">Bimë shtëpie</span>
+            <h3>Orkide Mbretërore</h3>
+            <p>Orkide e bardhë elegante në vazo qeramike, dhuratë ideale për çdo rast.</p>
+            <div class="card-footer">
+              <span class="price">32.00 €</span>
+              <a href="katalogu.html" class="btn btn-outline">Shiko Në Katalog</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=600&q=80" alt="Buqetë tulipanësh të verdhë">
+          <div class="card-content">
+            <span class="card-tag">Sezonale</span>
+            <h3>Rreze Pranvere</h3>
+            <p>Tulipanë të ndritshëm dhe lule stinore të lidhura me shirit natyral.</p>
+            <div class="card-footer">
+              <span class="price">20.00 €</span>
+              <a href="katalogu.html" class="btn btn-outline">Shiko Në Katalog</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 DreamScape. Të gjitha të drejtat e rezervuara.</p>
+      <p>kontakt@dreamscape-ks.com | +383 44 123 456</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
