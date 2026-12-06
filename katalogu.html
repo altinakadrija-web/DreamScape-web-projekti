@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DreamScape | Katalogu</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+
+<header>
+    <nav class="navbar" aria-label="Navigimi kryesor">
+
+        <a href="index.html" class="logo">
+            Dream<span>Scape</span>
+        </a>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Ballina</a>
+            </li>
+
+            <li>
+                <a href="katalogu.html" class="active">Katalogu</a>
+            </li>
+
+            <li>
+                <a href="rreth-nesh.html">Rreth Nesh</a>
+            </li>
+
+            <li>
+                <a href="login.html">Hyrje</a>
+            </li>
+
+            <li>
+                <a href="register.html" class="btn btn-nav">
+                    Regjistrohu
+                </a>
+            </li>
+
+        </ul>
+
+        
+
+        <div class="cart-wrapper">
+
+            <button
+                type="button"
+                class="cart-icon-btn"
+                id="cart-toggle"
+                aria-label="Hap shportën"
+                aria-expanded="false">
+
+                🛍️
+                <span id="cart-count">0</span>
+
+            </button>
+
+            <!-- Overlay -->
+
+            <div class="cart-overlay" id="cart-overlay"></div>
+
+            <!-- Cart drawer -->
+
+            <aside class="cart-drawer" id="cart-dropdown" hidden>
+
+                <div class="cart-header">
+
+                    <div>
+                        <h2>Shporta ime</h2>
+                        <p>Produktet e tua të preferuara</p>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="cart-close"
+                        aria-label="Mbyll shportën">
+                        ×
+                    </button>
+
+                </div>
+
+                <div class="cart-progress">
+
+                    <span>Je vetëm një hap larg porosisë!</span>
+
+                    <div>
+                        <span></span>
+                    </div>
+
+                </div>
+
+                <!-- Products in cart -->
+
+                <div id="cart-preview">
+
+                    <div class="empty-cart">
+                        <span>🛍️</span>
+                        <h3>Shporta është e zbrazët</h3>
+                        <p>Zgjidh lulet e tua të preferuara!</p>
+                    </div>
+
+                </div>
+
+                <!-- Cart total -->
+
+                <div class="cart-footer">
+
+                    <div class="cart-total-row">
+
+                        <span>Totali i produkteve</span>
+
+                        <strong id="cart-preview-total">
+                            0.00 €
+                        </strong>
+
+                    </div>
+
+                    <p class="cart-delivery-note">
+                        Dërgesa përcaktohet gjatë porosisë.
+                    </p>
+
+                    <button type="button" id="go-checkout">
+                        Vazhdo te porosia →
+                    </button>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </nav>
+</header>
+
+
+
+
+<main>
+
+    
+
+    <section class="page-header">
+
+        <h1>Katalogu i Luleve &amp; Bimëve</h1>
+
+        <p>
+            Zbulo koleksionin tonë të luleve dhe bimëve.
+            Zgjidh të preferuarat dhe porosit online!
+        </p>
+
+    </section>
+
+
+   
+
+    <section class="catalog-section"
+             aria-label="Katalogu i produkteve">
+
+        <div class="catalog-toolbar">
+
+            <div class="filter-group"
+                 role="group"
+                 aria-label="Filtro produktet">
+
+                <button
+                    type="button"
+                    class="filter-btn active"
+                    data-category="all">
+                    Të gjitha
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="buqeta">
+                    Buqeta
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="bime">
+                    Bimë shtëpie
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="evente">
+                    Evente
+                </button>
+
+            </div>
+
+            <div class="cart-badge">
+                Artikuj të zgjedhur:
+                <span id="cartCount">0</span>
+            </div>
+
+        </div>
+
+
+       
+        <div class="cards-flex">
+
+
+           
+
+            <article class="card product-card"
+                     data-category="buqeta">
+
+                <img
+                    src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=600&q=80"
+                    alt="Buqetë trëndafilash rozë">
+
+                <div class="card-content">
+
+                    <span class="card-tag">Buqeta</span>
+
+                    <h3>Buqetë "Romanca"</h3>
+
+                    <p>
+                        15 trëndafila rozë të freskët me gjethe
+                        eukalipti dhe paketim letre kraft.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="price">25.00 €</span>
+
+                        <button
+                            type="button"
+                            class="btn add-to-order-btn"
+                            data-product='Buqetë "Romanca"'
+                            data-price="25">
+                            Shto
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="card product-card"
+                     data-category="buqeta">
+
+                <img
+                    src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=600&q=80"
+                    alt="Buqetë trëndafilash të kuq">
+
+                <div class="card-content">
+
+                    <span class="card-tag">Buqeta</span>
+
+                    <h3>Klasike e Kuqe</h3>
+
+                    <p>
+                        21 trëndafila të kuq me kërcell të gjatë
+                        për përvjetorë dhe ditëlindje.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="price">40.00 €</span>
+
+                        <button
+                            type="button"
+                            class="btn add-to-order-btn"
+                            data-product="Klasike e Kuqe"
+                            data-price="40">
+                            Shto
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="card product-card"
+                     data-category="bime">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=600&q=80"
+                    alt="Orkide e bardhë">
+
+                <div class="card-content">
+
+                    <span class="card-tag">Bimë shtëpie</span>
+
+                    <h3>Orkide Mbretërore</h3>
+
+                    <p>
+                        Orkide e bardhë në vazo qeramike me
+                        udhëzim të shkurtër për kujdes.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="price">32.00 €</span>
+
+                        <button
+                            type="button"
+                            class="btn add-to-order-btn"
+                            data-product="Orkide Mbretërore"
+                            data-price="32">
+                            Shto
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+           
+
+            <article class="card product-card"
+                     data-category="bime">
+
+                <img
+                    src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=600&q=80"
+                    alt="Set sukulentesh">
+
+                <div class="card-content">
+
+                    <span class="card-tag">Bimë shtëpie</span>
+
+                    <h3>Set Sukulentesh</h3>
+
+                    <p>
+                        3 bimë sukulente të vogla dhe të qëndrueshme
+                        për tavolinë pune ose raft.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="price">15.00 €</span>
+
+                        <button
+                            type="button"
+                            class="btn add-to-order-btn"
+                            data-product="Set Sukulentesh"
+                            data-price="15">
+                            Shto
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="card product-card"
+                     data-category="evente">
+
+                <img
+                    src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=600&q=80"
+                    alt="Aranzhim për evente">
+
+                <div class="card-content">
+
+                    <span class="card-tag">Evente</span>
+
+                    <h3>Paketa "Ceremonia"</h3>
+
+                    <p>
+                        Aranzhim i plotë me lule të bardha dhe krem
+                        për dasma, fejesa dhe tavolina festive.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="price">120.00 €</span>
+
+                        <button
+                            type="button"
+                            class="btn add-to-order-btn"
+                            data-product='Paketa "Ceremonia"'
+                            data-price="120">
+                            Shto
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+           
+
+            <article class="card product-card"
+                     data-category="evente">
+
+                <img
+                    src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=600&q=80"
+                    alt="Kompozim lulesh shumëngjyrëshe">
+
+                <div class="card-content">
+
+                    <span class="card-tag">Evente</span>
+
+                    <h3>Kopshti i Ëndrrave</h3>
+
+                    <p>
+                        Kompozim lulesh stinore me ngjyra të gjalla
+                        për mbrëmje, ditëlindje dhe pritje zyrtare.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="price">55.00 €</span>
+
+                        <button
+                            type="button"
+                            class="btn add-to-order-btn"
+                            data-product="Kopshti i Ëndrrave"
+                            data-price="55">
+                            Shto
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+   
+
+    <section class="checkout-section" id="checkout">
+
+        <div class="checkout-heading">
+
+            <span>🌷</span>
+
+            <h2>Përfundo Porosinë</h2>
+
+            <p>
+                Plotëso të dhënat e mëposhtme për të vazhduar.
+            </p>
+
+        </div>
+
+
+        
+
+        <div class="checkout-order-preview">
+
+            <h3> Përmbledhja e Porosisë</h3>
+
+            <div id="checkout-items">
+
+                <p>Nuk keni zgjedhur ende produkte.</p>
+
+            </div>
+
+            <div class="checkout-final-total">
+
+                <span>Totali për pagesë</span>
+
+                <strong id="checkout-total">0.00 €</strong>
+
+            </div>
+
+        </div>
+
+
+       
+
+        <form id="checkout-form">
+
+            <h3 class="checkout-form-title">
+                Të dhënat e klientit
+            </h3>
+
+            <div class="checkout-grid">
+
+
+                <div class="form-group">
+
+                    <label for="customer-name">
+                        Emri dhe mbiemri
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Shkruaj emrin dhe mbiemrin"
+                        autocomplete="name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-phone">
+                        Numri i telefonit
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="+383 4X XXX XXX"
+                        autocomplete="tel"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-city">
+                        Qyteti
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-city"
+                        placeholder="Shkruaj qytetin"
+                        autocomplete="address-level2"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-address">
+                        Adresa e dërgesës
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-address"
+                        placeholder="Rruga dhe numri"
+                        autocomplete="street-address"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="delivery-date">
+                        Data e dërgesës
+                    </label>
+
+                    <input
+                        type="date"
+                        id="delivery-date"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="payment-method">
+                        Mënyra e pagesës
+                    </label>
+
+                    <select id="payment-method" required>
+
+                        <option value="">
+                            Zgjedh mënyrën e pagesës
+                        </option>
+
+                        <option value="Cash">
+                            Cash në dorëzim
+                        </option>
+
+                        <option value="Transfer bankar">
+                            Transfer bankar
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+           
+
+            <div class="form-group">
+
+                <label for="order-note">
+                    Shënim për porosinë (opsionale)
+                </label>
+
+                <textarea
+                    id="order-note"
+                    placeholder="Shkruaj ndonjë kërkesë të veçantë..."></textarea>
+
+            </div>
+
+
+            
+
+            <button
+                type="submit"
+                class="checkout-btn">
+
+                Konfirmo Porosinë
+
+            </button>
+
+            <p id="checkout-message" role="status"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+
+
+<footer>
+
+    <div class="footer-inner">
+
+        <p>
+            &copy; 2026 DreamScape.
+            Të gjitha të drejtat e rezervuara.
+        </p>
+
+        <p>
+            kontakt@dreamscape-ks.com |
+            +383 44 123 456
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
