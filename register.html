@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamScape | Regjistrimi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Navigimi kryesor">
+      <a href="index.html" class="logo">Dream<span>Scape</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="katalogu.html">Katalogu</a></li>
+        <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="register.html" class="btn btn-nav active">Regjistrohu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-card" aria-label="Formulari i regjistrimit">
+      <h1>Krijo Llogari</h1>
+      <form id="registerForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Emri dhe Mbiemri</label>
+          <input type="text" id="fullName" name="fullName" placeholder="p.sh. Arta Hoxha" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Email adresa</label>
+          <input type="email" id="regEmail" name="email" placeholder="emer@shembull.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Fjalëkalimi</label>
+          <div class="password-wrapper">
+            <input type="password" id="regPassword" name="password" placeholder="Të paktën 6 karaktere" required>
+            <button type="button" class="toggle-password-btn" data-target="regPassword" aria-pressed="false">Shfaq</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Konfirmo fjalëkalimin</label>
+          <div class="password-wrapper">
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Përsërit fjalëkalimin" required>
+            <button type="button" class="toggle-password-btn" data-target="confirmPassword" aria-pressed="false">Shfaq</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="city">Qyteti i dërgesës</label>
+          <select id="city" name="city" required>
+            <option value="">-- Zgjidh qytetin --</option>
+            <option value="prishtine">Prishtinë</option>
+            <option value="podujeve">Podujevë</option>
+            <option value="gjilan">Gjilan</option>
+            <option value="fushe-kosove">Fushë Kosovë</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Lloji i klientit</label>
+          <div class="choice-group">
+            <label class="choice-label">
+              <input type="radio" name="customerType" value="individual" checked>
+              Klient individual
+            </label>
+            <label class="choice-label">
+              <input type="radio" name="customerType" value="event">
+              Organizator eventesh / Biznes
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="choice-group">
+            <label class="choice-label">
+              <input type="checkbox" id="acceptTerms" name="terms" required>
+              Pranoj rregullat e përdorimit dhe politikën e privatësisë
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-accent" style="width: 100%;">Regjistrohu</button>
+
+        <div id="registerMessage" class="form-message" role="alert"></div>
+      </form>
+
+      <p class="form-footer-link">
+        Ke tashmë një llogari? <a href="login.html">Hyr këtu</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 DreamScape. Të gjitha të drejtat e rezervuara.</p>
+      <p>kontakt@dreamscape-ks.com | +383 44 123 456</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
